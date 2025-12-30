@@ -1,0 +1,7 @@
+{
+  "name": "Lễ Cưới Hạnh Phúc",
+  "description": "Ứng dụng đám cưới với thiệp mời điện tử, đếm ngược và bảng gửi lời chúc từ khách mời.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
